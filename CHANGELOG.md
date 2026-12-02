@@ -1,5 +1,20 @@
 # Changelog
 
+## [6.5.10](https://github.com/statnett/kafka-ops-julie/compare/v6.5.9...v6.5.10) (2026-12-02)
+
+
+### Bug Fixes
+
+* **deps:** update dependency redis.clients:jedis to v8.1.0 ([#932](https://github.com/statnett/kafka-ops-julie/issues/932)) ([715503e](https://github.com/statnett/kafka-ops-julie/commit/715503e58b1906056a510fb0d62f6ad1bda8c3ef))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.10 ([#933](https://github.com/statnett/kafka-ops-julie/issues/933)) ([6bc2532](https://github.com/statnett/kafka-ops-julie/commit/6bc2532663a5eec533a60cdc7539c505bfce82d2))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.12 ([#937](https://github.com/statnett/kafka-ops-julie/issues/937)) ([a684b4c](https://github.com/statnett/kafka-ops-julie/commit/a684b4cebbdaa18450947adb003f8324a418815c))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.15 ([#938](https://github.com/statnett/kafka-ops-julie/issues/938)) ([e935122](https://github.com/statnett/kafka-ops-julie/commit/e9351221d011c11e6f7cde11c2fd9199e9b5def2))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.4 ([#921](https://github.com/statnett/kafka-ops-julie/issues/921)) ([57ce92c](https://github.com/statnett/kafka-ops-julie/commit/57ce92cb61ae09151d27f4c3650ff5c71af89c5d))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.7 ([#929](https://github.com/statnett/kafka-ops-julie/issues/929)) ([65504a9](https://github.com/statnett/kafka-ops-julie/commit/65504a96e18902c4710fe20ea6a1214d51e75fdf))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.8 ([#930](https://github.com/statnett/kafka-ops-julie/issues/930)) ([1d9ccdd](https://github.com/statnett/kafka-ops-julie/commit/1d9ccdd065980929569387833f3d76f1c86ae64b))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.9 ([#931](https://github.com/statnett/kafka-ops-julie/issues/931)) ([6e97fe5](https://github.com/statnett/kafka-ops-julie/commit/6e97fe501bac8804ae125f86a5c347fd78608407))
+* dynamically alter or delete groupconfigs for KStreams ([#845](https://github.com/statnett/kafka-ops-julie/issues/845)) ([cec0785](https://github.com/statnett/kafka-ops-julie/commit/cec078580ef172fc9e502bf09a95ff75a8200aac))
+
 ## [6.5.9](https://github.com/statnett/kafka-ops-julie/compare/v6.5.8...v6.5.9) (2026-11-19)
 
 
