@@ -246,7 +246,7 @@
     <log4j.version>2.26.1</log4j.version>
     <lombok.version>1.18.48</lombok.version>
     <mockito.version>5.25.0</mockito.version>
-    <protobuf.version>4.36.2</protobuf.version>
+    <protobuf.version>4.37.0</protobuf.version>
     <slf4j.version>2.0.20</slf4j.version>
     <testcontainers.version>2.0.5</testcontainers.version>
     <typesafe.version>1.4.10</typesafe.version>
