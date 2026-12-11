@@ -1,5 +1,16 @@
 # Changelog
 
+## [6.5.11](https://github.com/statnett/kafka-ops-julie/compare/v6.5.10...v6.5.11) (2026-12-11)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.google.cloud:libraries-bom to v26.95.0 ([#941](https://github.com/statnett/kafka-ops-julie/issues/941)) ([0c0f66d](https://github.com/statnett/kafka-ops-julie/commit/0c0f66d6d8d908e545e34104a1c197087de1bdc6))
+* **deps:** update dependency jakarta.xml.bind:jakarta.xml.bind-api to v4.0.6 ([#944](https://github.com/statnett/kafka-ops-julie/issues/944)) ([39c12e2](https://github.com/statnett/kafka-ops-julie/commit/39c12e22e72f1bc3fcfb8fe76624847ff3529d2c))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.59.16 ([#940](https://github.com/statnett/kafka-ops-julie/issues/940)) ([f05019b](https://github.com/statnett/kafka-ops-julie/commit/f05019b7c9f840818de1c9d4774697df45ec5630))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.60.2 ([#946](https://github.com/statnett/kafka-ops-julie/issues/946)) ([06f6b83](https://github.com/statnett/kafka-ops-julie/commit/06f6b832c01458c19ace373cc3a59e4c9ae5aa3a))
+* **deps:** update protobuf monorepo to v4.37.0 ([#948](https://github.com/statnett/kafka-ops-julie/issues/948)) ([6db2745](https://github.com/statnett/kafka-ops-julie/commit/6db2745620d57682a24b2d58f77561707d84dcba))
+
 ## [6.5.10](https://github.com/statnett/kafka-ops-julie/compare/v6.5.9...v6.5.10) (2026-12-02)
 
 
