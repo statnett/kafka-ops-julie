@@ -199,7 +199,6 @@
                          several Confluent/Kafka artifacts, so only one copy could ever "win"
                          anyway; dropping them avoids an arbitrary, non-deterministic pick. -->
                     <exclude>git.properties</exclude>
-                    <exclude>kafka/kafka-version.properties</exclude>
                     <exclude>META-INF/io.netty.versions.properties</exclude>
                     <!-- Canonical well-known-types .proto sources bundled identically by both
                          protobuf-java and wire-schema-jvm; only the compiled classes are used at
