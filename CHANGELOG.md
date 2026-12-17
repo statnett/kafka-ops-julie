@@ -1,5 +1,14 @@
 # Changelog
 
+## [6.5.12](https://github.com/statnett/kafka-ops-julie/compare/v6.5.11...v6.5.12) (2026-12-17)
+
+
+### Bug Fixes
+
+* **deps:** update dependency com.fasterxml.jackson:jackson-bom to v2.23.1 ([#955](https://github.com/statnett/kafka-ops-julie/issues/955)) ([7fd767c](https://github.com/statnett/kafka-ops-julie/commit/7fd767cd42a02b604ce7bcbea09d8297afe0952b))
+* **deps:** update dependency com.google.cloud:libraries-bom to v26.96.0 ([#958](https://github.com/statnett/kafka-ops-julie/issues/958)) ([68fda91](https://github.com/statnett/kafka-ops-julie/commit/68fda912097a942e3d3a9b7b20b65fa630731a96))
+* **deps:** update dependency software.amazon.awssdk:bom to v2.61.1 ([#959](https://github.com/statnett/kafka-ops-julie/issues/959)) ([6ada22a](https://github.com/statnett/kafka-ops-julie/commit/6ada22a6983fb4787034161f9f020fb241340860))
+
 ## [6.5.11](https://github.com/statnett/kafka-ops-julie/compare/v6.5.10...v6.5.11) (2026-12-16)
 
 
