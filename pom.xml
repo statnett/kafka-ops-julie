@@ -4,7 +4,7 @@
 
   <groupId>com.purbon.kafka</groupId>
   <artifactId>julie-ops</artifactId>
-  <version>6.5.12</version>
+  <version>6.5.13-SNAPSHOT</version>
 
   <name>A Kafka operations manager, julie ops</name>
   <description>
